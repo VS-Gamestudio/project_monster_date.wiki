@@ -1,4 +1,4 @@
-#Serious Game Design Document Outline
+# Serious Game Design Document Outline
 A game design document is the blueprint from which a game is to be built. As such, every single
 detail necessary to build the game should be addressed. The larger the team and the longer the
 design and development cycle, the more critical is the need. For your purpose, the intent is to
@@ -13,7 +13,7 @@ You do not need to include all topics and you do not need to use the numbered ou
 your document., but as a team you should review all items to be sure that you have considered all
 of these elements and why they are or are not relevant to your game. It should also be easy for
 me to identify the topic that you are covering.
-##1. Title Page (page and all elements are required)
+## 1. Title Page (page and all elements are required)
  Game Name – This is more important than you think even in a non-commercial
 environment. It sets the tone for the game’s use and gives it an identity.
  Tag line – a tag line is a statement or phrase that brands your game. Famous tag lines
@@ -26,7 +26,7 @@ Question Everything”, Pokémon: “Gotta catch em all!”
 only needed if you are working on multiple versions of the document or
 making major changes to the game. Probably not needed for most games in this class.
 However if I review a version that then significantly changes, include the history.
-##3. Game Overview (required of all games) 
+## 3. Game Overview (required of all games) 
 this is intended as a cohesive paragraph or two that
 lets someone understand what you are working on. It must include
  Purpose of the Game – pedagogical objective(s) for educational games, training goal, or
@@ -41,7 +41,7 @@ experiment to see if it will work, why does the researcher believe that it might
  Target audience. There’s a significant difference in a game teaching biology to a
 kindergartener or to a college student
  Genre(s)
-##4. Gameplay 
+## 4. Gameplay 
 this section would tell a player what to expect. Not a lot of detail (that comes
 later).
  Objectives – What are the objectives of the game? Is it to reach a destination, retrieve the
@@ -49,7 +49,7 @@ chalice, accrue the most money, or solve a puzzle in the fastest amount of time?
  Game Progression and Play Flow – How does the game flow for the game player? Is
 there an overall scoring and objective for the game or is it a progression of levels?
  Mission, challenge or puzzle structure
-##5. Mechanics (Key Section) 
+## 5. Mechanics (Key Section) 
 These are topics that should be covered if relevant. All games are
 different and not everything applies. Consider this a checklist to help you capture all that is
 important. It should be complete enough that someone could build a clone of your game
@@ -78,7 +78,7 @@ of each screen
  Game Options - What are the options and how do they affect game play?
  Replaying and saving
  Cheats and Easter Eggs if there are any
-##6. Story and Narrative 
+## 6. Story and Narrative 
 If you have a puzzle game, there is probably no backstory or story. As
 soon as you add an avatar of any sort, you have a story. It may be as simple as who the
 character is.
@@ -91,11 +91,11 @@ episodic, … Use one of the models to describe the story of the game.
 Remember that there are different approaches to the narrative: how it is exposed, who is
 telling it and the sequence that things happen. If you are using cut scenes to progress the
 story, describe the cut scenes in detail.
-##7. Game World
+## 7. Game World
  describe the general look and feel of world. Of particular importance is whether
 the world is broken up into different areas that are relevant to the game. If it is, describe how
 they are connected, how the player moves between them, and how they relate to levels.
-##8. Characters and Opponents
+## 8. Characters and Opponents
  Player avatar. Indicate if the user has the ability to define their own avatar and what
 options they are able to define.
  List of characters in the game: identify which are playable and which are not. If there are
@@ -106,7 +106,7 @@ and if there is a specific number of them, etc.
  Explain the relevance of each player to the story and their relationship to other characters.
 If certain of the characters only appear in certain levels or areas, explain that as well.
  This is also the place to describe any AI that is used for these characters.
-##9. Levels
+## 9. Levels
  General description of how levels are used. If they are very similar, the detailed level
 descriptions need not be very long.
  For each level, describe what additional skills or information they are learning?
@@ -123,7 +123,7 @@ that put on it?
  How is the player’s progress assessed at the end of the level?
  Are they allowed to replay levels? Does progression through the levels require a specific
 level of accomplishment (that is are subsequent levels being unlocked)?
-##10. User Interface
+## 10. User Interface
  What is the visual system? Specifically,
 If there is a HUD, what is on it, how is it displayed and how is it accessed?
 What menus are included and how are they navigated?
@@ -134,17 +134,17 @@ commands?
  Game Art – intended style
  Help System
  Settings – what can the user change?
-##11. Content Additions 
+## 11. Content Additions 
 How can the administrator add new content to the game? The information
 on the Functional Specification and Software Design Document pages may be useful in
 thinking about this non-game part of our project.
-##12. Feedback for the Player 
+## 12. Feedback for the Player 
 How can the player tell if they are doing well? Is there mechanisms
 to tell them what they are doing wrong?
-##13. Data Collection for the Administrator 
+## 13. Data Collection for the Administrator 
 What information is being collected for the
 administrator? How can they access it?
-##14. Deployment 
+## 14. Deployment 
 Describe everything that a person will need to run the game.
  Where is it deployed?
  How can they recreate it?
@@ -154,7 +154,7 @@ this document!
  If it is a game that runs on local devices, deployment includes how to rebuild it and where it
 needs to be stored for users to be able to download it
  What configurations and settings are required to get the game working?
-##15. Development 
+## 15. Development 
 What does a developer need to know in order to continue development on the
 game? The information on the Software Design Document pages may be useful in thinking
 about what needs to be captured.
