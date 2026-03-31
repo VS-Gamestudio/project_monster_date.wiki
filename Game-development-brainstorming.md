@@ -2,7 +2,7 @@
 - additional actions during dating instead of just dialogue options
 - dating your mistakes -> bad person goes through hell and can date their "past mistakes"
 - changing environment depending on choices..? (if possible)
-- limbo, hell, afterlie, smth smth
+- limbo, hell, afterlife, smth smth
 - different endings based on confrontation ....
 - characters try to incentivise certain behaviour/actions
 - characters have preferences toward other characters
