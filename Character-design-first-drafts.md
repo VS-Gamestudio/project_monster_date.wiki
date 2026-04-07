@@ -1,1 +1,2 @@
-<img width="2480" height="3508" alt="dating game" src="https://github.com/user-attachments/assets/64106fe7-3ae2-470e-8b8b-0d5a6d254d9f" />
+
+<img width="3508" height="2480" alt="dating game" src="https://github.com/user-attachments/assets/f42896ed-ec96-4bfe-a381-d4faf86bb874" />
