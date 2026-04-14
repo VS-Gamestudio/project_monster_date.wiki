@@ -4,3 +4,7 @@ General:
 
 GDScript:
 * https://www.youtube.com/watch?v=e1zJS31tr88
+
+Useful Websites (Discuss with River before using things due to Licenses):
+* https://godotshaders.com/
+* https://godotengine.org/asset-library/asset
