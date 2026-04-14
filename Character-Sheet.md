@@ -19,3 +19,6 @@ Personality Traits Favourite Sayings, habits |   |   |   |   |  
 Relationships  (Incl. Behaviour) |   |   |   |   |  
 Family Relationship (Incl. Behaviour) |   |   |   |   |  
 Problem Relationships |   |   |   |   |  
+
+
+[Hirohiko Araki’s Character Sheet (Original Template).md](https://github.com/user-attachments/files/26722161/Hirohiko.Araki.s.Character.Sheet.Original.Template.md)
