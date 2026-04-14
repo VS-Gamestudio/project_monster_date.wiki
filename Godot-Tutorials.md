@@ -8,3 +8,6 @@ GDScript:
 Useful Websites (Discuss with River before using things due to Licenses):
 * https://godotshaders.com/
 * https://godotengine.org/asset-library/asset
+
+Plugins/Assets:
+* https://godotengine.org/asset-library/asset/3654
