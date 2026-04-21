@@ -19,7 +19,7 @@ Dating progress will be tracked by a number count, that the player can not see. 
 
 # Story and Narrative
 MC is a character who just died and has no memories of their life prior to waking up in the realm of the dead. There they meet different characters who they talk to, which may lead to dating. While they interact and talk/date with the characters, they receive memories of the past, which influence their dialogue options. They have a story with each of these characters. Probably one that leads each dateable to a "good" ending and one that leads them to an "unhinged" ending. For the MC themselves, there can be multiple endings. One for the MC committing to each of the dateables, one for them just wanting to stay single, and maybe some secret endings where they get in a relationship with combinations of the characters.
-The "good" endings are implemented via the MC and the chosen character having a dialogue about their future plans and walking off into the sunset together.
+The "good" endings are implemented via the MC and the chosen character having a dialogue about their future plans and walking off into the "sunset" together.
 
 # Game World
 Talking Interface/ Room of Memories.
