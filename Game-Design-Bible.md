@@ -28,7 +28,7 @@ Talking Interface/Room of Memories.
 # Characters / Opponents
 Characters that will definitely be in the game or are very close to being committed to:
 
-The Office Blob
+The Office Blob:
 A regular office worker who likes rules and being precise. They want to explain the unexpected spawning of the MC in their world. They want to categorize the MC, just as at their job everything is able to be categorized. On the surface this character truly lives for their job, and at first you only get to know their office persona. By gradually getting closer to them, the player can make them open up and get to know the persona behind the job. Optically they have the head of a blobfish (on land) and a suit, but more of a regular office suit, nothing fancy (maybe something with the same vibe as Dwight from The Office?). If you get to known them better, there might be a different version of the head that resembles a bit more how a blobfish in its natural environment would actually look, which is a metaphor for how beautiful/different the office blob actually looks when they are in their element
 
 # Levels
