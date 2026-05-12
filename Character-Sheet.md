@@ -21,8 +21,6 @@ Family Relationship (Incl. Behaviour) |   |   |   |   |  
 Problem Relationships |   |   |   |   |  
 
 
-[Hirohiko Araki’s Character Sheet (Original Template).md](https://github.com/user-attachments/files/26722161/Hirohiko.Araki.s.Character.Sheet.Original.Template.md)
-
 
 DSA 20 Fragen
 1. Wie sieht dein Held aus?
@@ -45,3 +43,7 @@ DSA 20 Fragen
 18. Wie steht es um die Liebe deiner Heldin?
 19. Welches dunkle Geheimnis trägt dein Held mit sich herum?
 20. Welche maßgeblichen Charakterzüge machen deine Heldin aus?
+
+
+[Hirohiko Araki’s Character Sheet (Original Template).md](https://github.com/user-attachments/files/26722161/Hirohiko.Araki.s.Character.Sheet.Original.Template.md)
+
