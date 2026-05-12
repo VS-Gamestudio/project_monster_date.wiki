@@ -22,3 +22,26 @@ Problem Relationships |   |   |   |   |  
 
 
 [Hirohiko Araki’s Character Sheet (Original Template).md](https://github.com/user-attachments/files/26722161/Hirohiko.Araki.s.Character.Sheet.Original.Template.md)
+
+
+DSA 20 Fragen
+1. Wie sieht dein Held aus?
+2. Wie wirkt deine Heldin auf Fremde?
+3. Wie ist dein Held aufgewachsen?
+4. Hat deine Heldin noch Bindungen zu Menschen aus der Vergangenheit?
+5. Warum hat sich dein Held in die große weite Welt begeben?
+6. Hat deine Heldin zuvor schonmal ihren Geburtsort verlassen?
+7. Glaub dein Held an Götter?
+8. Wie steht deine Heldin zur Zauberei?
+9. Für was oder auch für wen würde dein Held sein Leben riskieren?
+10. Was ist der größte Wunsch deiner Heldin?
+11. Was fürchtet dein Held mehr als alles andere auf der Welt?
+12. Wie viel Moral und wie viel Gesetzestreue besitzt dein Heldin?
+13. Wie verhält sich dein Held Fremden gegenüber?
+14. Was bedeutet deiner Heldin das Leben anderer?
+15. Welches Verhältnis hat dein Held zu Tieren?
+16. Welches Verständnis von Schönheit hat deine Heldin?
+17. Was sind die Lieblingsgetränke und was ist die Lieblingsspeise deines Helden?
+18. Wie steht es um die Liebe deiner Heldin?
+19. Welches dunkle Geheimnis trägt dein Held mit sich herum?
+20. Welche maßgeblichen Charakterzüge machen deine Heldin aus?
